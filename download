@@ -1,0 +1,7 @@
+# Nunca envie cópias de segurança nem exportações com dados de membros
+backup*.json
+Backup*
+*.xlsx
+*.csv
+.DS_Store
+node_modules/
